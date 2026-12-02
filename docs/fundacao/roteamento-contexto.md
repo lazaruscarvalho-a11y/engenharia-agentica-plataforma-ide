@@ -1,6 +1,6 @@
 # Rota vigente para Discovery 02
 
-Para esta frente, parta de [ESTADO-ATUAL](../../ESTADO-ATUAL.md), [retomada D02](../01-discovery/discovery-02/RETOMADA.md) e [retificações D02](../01-discovery/discovery-02/RETIFICACOES.md), por SHA imutável. O mapa geral abaixo permanece auxiliar; não substitui a rota D02 nem suas restrições atuais.
+Para esta frente, parta de [ESTADO-ATUAL](https://github.com/lazaruscarvalho-a11y/engenharia-agentica-plataforma-ide/blob/8bbd93151640865995fa8a8dfe3d2d5db15da6ec/ESTADO-ATUAL.md), [retomada D02](https://github.com/lazaruscarvalho-a11y/engenharia-agentica-plataforma-ide/blob/8bbd93151640865995fa8a8dfe3d2d5db15da6ec/docs/01-discovery/discovery-02/RETOMADA.md) e [retificações D02](../01-discovery/discovery-02/RETIFICACOES.md), por SHA imutável. O mapa geral abaixo permanece auxiliar; não substitui a rota D02 nem suas restrições atuais.
 
 # Roteamento de contexto
 
