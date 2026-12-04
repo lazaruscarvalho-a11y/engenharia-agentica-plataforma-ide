@@ -1,6 +1,6 @@
 # Recuperação de origens
 
-Comece pelo [catálogo de origens](origens.md). Confirme o commit e o caminho na mesma revisão. A autoridade de um registro, a prova de publicação e a configuração nativa do Projeto mantêm os respectivos escopos. Os originais e as entradas existentes permanecem em suas árvores observadas durante esta composição intermediária.
+Comece pelo [catálogo de origens](origens.md). Confirme o commit e o caminho na mesma revisão. A autoridade de um registro, a prova de publicação e a configuração nativa do Projeto mantêm os respectivos escopos. Os originais e as entradas históricas permanecem nas árvores que identificam. O checkpoint documental R15 está registrado em [Estado](../../ESTADO-ATUAL.md); as próximas edições de trabalho devem conservar os pins, a proveniência e o alcance de cada prova, sem reescrever bytes históricos como se sempre tivessem sido diferentes.
 
 [Manifesto B01](https://github.com/lazaruscarvalho-a11y/engenharia-agentica-plataforma-ide/blob/fb00d89b5a0ee06034db5c3a7d01ac51bd56198e/docs/continuidade/MANIFESTO.json) · [Manifesto das Fontes D02](https://github.com/lazaruscarvalho-a11y/engenharia-agentica-plataforma-ide/blob/8bbd93151640865995fa8a8dfe3d2d5db15da6ec/docs/chatgpt/MANIFESTO-FONTES.md)
 
