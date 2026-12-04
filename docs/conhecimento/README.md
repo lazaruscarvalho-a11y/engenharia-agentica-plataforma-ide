@@ -2,6 +2,12 @@
 
 Mapa dos donos temáticos nesta edição do Git. Cada página indica a autoridade, a revisão e o alcance de seus registros. Use o [catálogo histórico](../historico/README.md) quando a consulta depender de uma edição anterior, prova ou fonte de origem. As retomadas de B01 e D02 seguem suas rotas próprias.
 
+## Como usar e atualizar este mapa
+
+Este mapa roteia o conhecimento da futura Plataforma/IDE. As instruções para o agente que trabalha hoje neste repositório têm dono em [Trabalho e autoridade](../governanca/trabalho-e-autoridade.md). Localização em `docs/conhecimento/` ou presença em `main` não prova aprovação, implementação ou atualidade universal: leia a identidade, o recorte e a natureza da afirmação no destino.
+
+Para uma dúvida simples, abra o dono e o trecho pertinente. Para investigar ou alterar uma definição, recupere a decisão, suas condições, retificações e saldo; expanda às origens quando elas alterarem a conclusão. Registre uma proposta no dono apropriado com natureza explícita, sem duplicá-la em vários temas ou transformá-la em decisão. Quando uma mudança afetar IDs, âncoras, remissões ou saldos, atualize os consumidores no mesmo ciclo de acordo com [Manutenção](../governanca/manutencao-da-base.md). O índice não substitui o conteúdo nem resolve uma pendência apenas por catalogá-la.
+
 | Assunto | Fronteira deste dono | Família editorial |
 | --- | --- | --- |
 | [Atuação por etapa](agentes-e-fluxos/atuacao-por-etapa.md) | Etapas do trabalho do Projeto em `metodologia-e-fases.md`. | r04 |

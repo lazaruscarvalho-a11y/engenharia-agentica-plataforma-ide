@@ -2,6 +2,12 @@
 
 As sete etapas reproduzem o método relatado pelo usuário. As fases 00–09 organizam esse trabalho conforme a proposta da fundação adotada para orientar as sessões. O Projeto está em discovery e especificação. Requisitos de produto, escolhas técnicas e vigência normativa dependem dos atos próprios. [Método de origem][metodo] · [Orientações D02][instrucoes]
 
+## Alcance do método e das capacidades
+
+Este arquivo descreve o método de desenvolvimento do Projeto e a finalidade das fases. A atuação das sessões atuais tem núcleo em [Trabalho e autoridade](trabalho-e-autoridade.md), com permissões efetivas do ambiente e da tarefa. Descrições de agentes, memória, orquestração e extensões em `docs/conhecimento/` pertencem à futura IDE; não comprovam que o cliente atual dispõe dessas capacidades. Nomes propostos como `AGENTES.MD` e `PENDENCIAS.MD` não substituem os caminhos operacionais existentes. A qualificação é editorial; não aprova mecanismos de produto.
+
+Gates históricos de uma migração, condições atuais de edição/publicação e critérios futuros da IDE têm objetos próprios. A reestruturação documental concluída não implementa a plataforma, e um refinamento aberto não invalida a definição funcional que o antecede. Se houver necessidade de voltar a uma etapa, reabra somente o recorte que a nova evidência afetou, com a autoridade pertinente.
+
 <a id="k-metodo-sete-etapas"></a>
 
 ## Sete etapas
@@ -22,7 +28,7 @@ Uma nova evidência ou revisão pode devolver trabalho a descoberta, especifica�
 
 ## Fases 00–09
 
-Cada fase descreve o objeto de trabalho, a evidência de saída e o retorno diante de uma insuficiência material. As fases guiam o trabalho e a manutenção de documentos com conteúdo e finalidade. O nome histórico do diretório `docs/06-execucao` conserva seu significado de origem. [Fases e retornos de origem][fases]
+Cada fase descreve o objeto de trabalho, a evidência de saída e o retorno diante de uma insuficiência material. A tabela apresenta o processo completo; sua aplicação por funcionalidade segue o percurso abaixo, sem pressupor maturidade uniforme de todos os assuntos. As fases guiam o trabalho e a manutenção de documentos com conteúdo e finalidade. O nome histórico do diretório `docs/06-execucao` conserva seu significado de origem. [Fases e retornos de origem][fases]
 
 | Fase | Entrada, trabalho e evidência de saída | Retorno pertinente |
 | --- | --- | --- |
@@ -45,11 +51,32 @@ Uma funcionalidade segue a cadeia necessidade → decisão ou requisito aprovado
 
 Uma prova técnica isolada em discovery precisa de hipótese, recorte de dados e permissões, critério de conclusão e destino explícito do material. Um resultado favorável vale no objeto e cenário examinados. Autorização de construção, arquitetura ou operação exige prova e ato próprios. A passagem futura de simulação para integração interna deve reconciliar contratos e observar direitos, ambientes, dados e resultados reais. [Provas isoladas][gates] · [Construção e internalização][externo] · [Autoridade e limites](trabalho-e-autoridade.md#k-trabalho-atos)
 
+<a id="k-metodo-funcionalidade"></a>
+
+## Da definição aceita à conclusão de uma funcionalidade
+
+Este percurso aplica as etapas M-01–M-07 e as fases 00–09 ao recorte concreto. É orientação metodológica deste projeto; não acrescenta funcionalidade, arquitetura ou norma à futura IDE. A visão da plataforma completa na fase 08 não exige construir todos os seus componentes em cada entrega. Funcionalidades aceitas, outras em desenvolvimento e outras em discovery podem coexistir.
+
+| Momento | Trabalho legítimo e condição | Evidência e lugar de registro |
+| --- | --- | --- |
+| Recuperar o que está definido | Localizar dono, requisito/decisão, ato competente, revisão, negativas, condições, critérios de aceitação e saldo. Ausência de código não reabre uma definição aceita. | Vínculo ao dono e à origem; distinguir texto aceito de proposta técnica e pendência residual. |
+| Refinar a parcela restante | Separar esclarecimento, detalhe compatível, escolha material nova, alteração de decisão e correção factual. Escolha ordinária coberta pelo mandato pode ser executada; mecanismo que determine semântica, interface, direito ou critério ainda aberto precisa de proposta e decisão devida. | Registrar no dono somente a formulação substantiva, com origem e alcance; atualizar saldo e consumidores incidentes. |
+| Preparar desenvolvimento | Confirmar escopo já autorizado, base, especificação validada, critérios competentes, interfaces, restrições, dependências, testes e recuperação. Demonstrar por relação concreta qual lacuna impede qual resultado. | Plano/tarefa existente do recorte com requisito → critério → mudança → teste → prova. Se faltar aprovação material ou oráculo essencial, preparar proposta e prosseguir nas partes independentes. |
+| Desenvolver o escopo pronto | Implementar somente a funcionalidade suficientemente definida e autorizada, na revisão e fronteira de mudança escolhidas. Não exigir fechamento de todo o backlog, ratificação de candidatos não incidentes ou gates históricos da migração. | Mudanças e testes vinculados às definições; desvio material permanece proposto até ato competente. Um protótipo autorizado continua protótipo. |
+| Receber aprovação parcial ou mudança | Aplicar somente a parcela, edição e condições aprovadas. Conservar alternativas não aceitas como propostas. Se o requisito mudar durante código, localizar implementações, testes, critérios, docs e projeções afetados. | Preservar ato anterior; registrar sucessão/retificação e impacto, reabrir apenas a dependência atingida e revalidar os consumidores. Não reescrever retrospectivamente o aceite. |
+| Verificar e concluir | Comparar o comportamento entregue com critérios devidos, incluindo falhas e condições relevantes. Obter revisão/aceite no alcance requerido. Commit, PR ou um teste isolado não bastam. | Evidências reproduzíveis, revisão, critérios atendidos e saldo com impacto; atualizar dono e continuidade antes do fechamento lógico. Publicação e operação exigem provas e autorizações próprias. |
+
+No recibo ou na continuidade da tarefa, use o vocabulário da fonte e diferencie: **implementado** (mudança existente identificada), **testado** (ensaio executado com cenário e resultado), **aceito** (ato competente sobre edição e recorte), **publicado** (destino e revisão observados) e **operado** (execução real no ambiente e alcance provados). Um desses fatos não implica os demais. Uma falha de teste não revoga automaticamente o requisito; uma aprovação de requisito não comprova a implementação.
+
+Uma lacuna não incidente não bloqueia a funcionalidade pronta. Uma dependência impeditiva também não pode ser dispensada por chamar o trabalho de refinamento. Registre a relação que justifica prosseguir ou restringir; não crie um gate global. Preserve SDD, controles corporativos e alçadas realmente aplicáveis. As perguntas PE-08/R04-PEN-042 e D02-PEN-001/002 continuam abertas no seu residual: referência estável/repositório próprio não determinam algoritmo de identidade; compreender a necessidade não decide stack, schema, limiar ou arquitetura.
+
 <a id="k-metodo-coordenacao"></a>
 
 ## Distribuição, integração e revisão
 
 A coordenação delega com identidade de tarefa, objetivo, fontes e versões, caminhos exclusivos, interfaces, dependências, direitos, entregas, oráculos e condição de escalonamento. A equipe declara evidência, limites e dependências no retorno, integra diffs e resolve colisões. Resultados úteis de uma frente seguem quando não dependem da parte impedida. O saldo de tentativa se vincula à causa material, inclusive ao trocar de agente ou tarefa. [Protocolo de delegação][delegacao] · [Limites de tentativa e falha](trabalho-e-autoridade.md#k-trabalho-persistencia)
+
+Na decomposição do trabalho atual, use o [procedimento de paralelismo e integração](manutencao-da-base.md#k-manutencao-paralelo), incluindo conflitos de significado e consumidores compartilhados. Essa convenção de trabalho não decide como a futura IDE implementará seu orquestrador.
 
 Orientar verificações independentes a partir dos requisitos. A auditoria final incide sobre versão congelada e tem revisor distinto da autoria. Quando o exame disponível for da própria autoria, registrar sua natureza e limitar a conclusão. Prova local, parecer técnico, aceite e vigência têm alcances distintos. [Revisão e independência][delegacao]
 
